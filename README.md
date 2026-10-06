@@ -143,3 +143,9 @@ Since open source helps me, I make my own projects open source too <br>
 <td width="2000"><img src="https://github-trophies.vercel.app/?username=Chintanpatel24&rank=SECRET,SSS,SS,S,AAA,AA&row=2&column=9&theme=gruvbox"></td>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=chintanpatel24&theme=meta-dark&hide_border=flase)](https://git.io/streak-stats)
+
+
+<details>
+
+<img src="https://gitlyy.vercel.app/api/contribution?username=Chintanpatel24&hide_border=true"/>
+<img src="https://gitlyy.vercel.app/api/contribution?username=Chintanpatel24&layout=pulse&hide_border=true"/>
