@@ -86,15 +86,15 @@
 - **[NEO-MIRAI](https://github.com/Chintanpatel24/NEO-MIRAI)** - Website clone experiment
 
 <details>
-<summary> Older Experiments </summary>
+<summary>More</summary>
+
+### Older Experiments
 
 - **[-Fake-products-Identification-by_Blockchain](https://github.com/Chintanpatel24/-Fake-products-Identification-by_Blockchain)** - Fake product identification using Solidity & blockchain
 - **[Machine-Lerning-Algorithems](https://github.com/Chintanpatel24/Machine-Lerning-Algorithems)** - Machine learning algorithms in Python
 - **[hello-world-from-everywhere](https://github.com/Chintanpatel24/hello-world-from-everywhere)** - Hello World collection
 
-</details>
-
-## Future Plans
+### Future Plans
 
 *(Concept / planned projects — not yet implemented)*
 
@@ -105,6 +105,8 @@
 - **[devilseed](https://github.com/midwings/devilseed)** - Planned Midwings project
 - **[Howl](https://github.com/TattvaOrg/Howl)** - Planned TattvaOrg project
 - **[Wt-](https://github.com/TattvaOrg/Wt-)** - Planned TattvaOrg project
+
+</details>
 
 ## Notable Contributions Based on My Interest
 
