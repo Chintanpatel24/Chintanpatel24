@@ -1,3 +1,18 @@
+### hi!!
+<!--I choose technology over fields, so I am not interested in one field like web, cyber, ML, appdev, etc.
+So there's no boundary for me. -->
+About me — it's <br>
+just tech <br>
+and <br>
+I keep low cortisol even under the highest stress. <br>
+I code because I want to & I enjoy it. <br>
+Every toy project I build solves a problem I have or replaces something that doesn't meet my needs. <br>
+So <br>
+I use open source, swarm with it — building without spending money on API bullies. <br>
+Since open source helps me, I make my own projects open source too. <br>
+> You'll find everything from `file & project managers` to full `IDEs`, from `Linux dotfiles` to `larger software` and `setups`, and even from `OSINT dashboards` to `ethical hacking tools`.<br>
+- Just `@` me — I'll be there for sure!
+
 ## Start Here
 
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine
