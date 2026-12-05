@@ -100,3 +100,27 @@
 - **[devilseed](https://github.com/midwings/devilseed)** - Midwings repository
 
 </details>
+
+## Open Source Contributions
+
+- **[robin](https://github.com/apurvsinghgautam/robin)** - AI-powered dark web OSINT tool
+- **[Bibi-Bird](https://github.com/Alfredredbird/Bibi-Bird)** - SQL injection automation tool
+- **[tookie-osint](https://github.com/Alfredredbird/tookie-osint)** - OSINT tool for finding social media accounts across platforms
+- **[web-check](https://github.com/lissy93/web-check)** - All-in-one OSINT tool for analyzing any website
+- **[sherlock](https://github.com/sherlock-project/sherlock)** - Hunt down social media accounts by username across social networks
+- **[Subdominator](https://github.com/Stratus-Security/Subdominator)** - Subdomain takeover detection tool
+- **[dark-web-osint-tools](https://github.com/apurvsinghgautam/dark-web-osint-tools)** - Curated OSINT tools for the dark web
+- **[OSINT-Framework](https://github.com/lockfale/OSINT-Framework)** - OSINT resource directory and framework
+- **[opencode](https://github.com/anomalyco/opencode)** - Open-source terminal coding agent
+- **[ollama](https://github.com/ollama/ollama)** - Local LLM runner and model ecosystem
+- **[VibeVoice](https://github.com/microsoft/VibeVoice)** - Open-source frontier voice AI
+- **[freebuff](https://github.com/CodebuffAI/freebuff)** - Free coding agent
+- **[awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)** - Curated collection of agent skills for coding agents
+- **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** - Categorized collection of OpenClaw skills
+- **[appwrite](https://github.com/appwrite/appwrite)** - Open-source backend cloud for agents and developers
+- **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** - Open-source coding curriculum and platform
+- **[caffyne-shell](https://github.com/caffyne-org/caffyne-shell)** - Lightweight Wayland desktop shell powered by Fabric
+- **[Niri-glass](https://github.com/zaroutt/Niri-glass)** - Glass and refraction effects for Niri
+- **[hyprfm](https://github.com/soyeb-jim285/hyprfm)** - Lightweight Qt6/QML file manager for Hyprland
+- **[rainmeter](https://github.com/rainmeter/rainmeter)** - Desktop customization tool for Windows
+- **[fastfetch](https://github.com/LierB/fastfetch)** - Fastfetch config presets
