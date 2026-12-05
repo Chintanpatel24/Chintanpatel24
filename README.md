@@ -89,7 +89,7 @@
 - **[NEO-MIRAI](https://github.com/Chintanpatel24/NEO-MIRAI)** - Website clone experiment
 
 <details>
-<summary>Experiments & Learning</summary>
+<summary> Older Experiments </summary>
 
 - **[-Fake-products-Identification-by_Blockchain](https://github.com/Chintanpatel24/-Fake-products-Identification-by_Blockchain)** - Fake product identification using Solidity & blockchain
 - **[Machine-Lerning-Algorithems](https://github.com/Chintanpatel24/Machine-Lerning-Algorithems)** - Machine learning algorithms in Python
