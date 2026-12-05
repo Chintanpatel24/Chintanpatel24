@@ -20,7 +20,7 @@
 
 ## Current Projects
 
-### Love for Linux
+### Linux & Desktop
 
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid effect and glassmorphism for Niri
 - **[Bubble](https://github.com/TattvaOrg/Bubble)** - Lightweight Qt6/QML file manager
@@ -54,7 +54,7 @@
 - **[Neuryx_v2](https://github.com/Chintanpatel24/Neuryx_v2)** - Train a deep transformer on your own data
 - **[how-it-works](https://github.com/Chintanpatel24/how-it-works)** - LLM-generated Mermaid architecture diagrams to understand behind-the-scenes internals
 
-### GitHub & Developer Tools
+### Systems & Web Tools
 
 - **[orion](https://github.com/orion-ide/orion)** - Fast IDE built in Rust for older hardware with a vintage vibe and modern features
 - **[silica](https://github.com/flint-md/silica)** - CLI tool that visualizes project structure graphically for easier codebase understanding
@@ -65,9 +65,6 @@
 - **[pinme](https://github.com/Chintanpatel24/pinme)** - Pin your repositories in your README as a pinned repo list
 - **[pinme-Ex](https://github.com/Chintanpatel24/pinme-Ex)** - Example repository of pinme-generated SVGs
 - **[saternet](https://github.com/Chintanpatel24/saternet)** - Manage all your Python virtual environments in one place
-
-### Security & OSINT
-
 - **[grudarin](https://github.com/midwings/grudarin)** - Network spy tool
 - **[mipler](https://github.com/Chintanpatel24/mipler)** - Structured investigation dashboard for collected OSINT data
 - **[torot](https://github.com/Chintanpatel24/torot)** - Run multiple bug bounty tools concurrently with AI
