@@ -6,9 +6,17 @@
 - **[Bubble](https://github.com/TattvaOrg/Bubble)** - Fast, minimal Qt6/QML file manager
 - **[Awe](https://github.com/TattvaOrg/Awe)** - Material-themed desktop widgets for Linux
 - **[drizzle](https://github.com/TattvaOrg/drizzle)** - Lightweight dock for Wayland desktops
-- **[awesome-fastfetch](https://github.com/Chintanpatel24/awesome-fastfetch)** - Community-curated collection of fastfetch configurations
+- **[Glare](https://github.com/TattvaOrg/Glare)** - Lightweight system state manager TUI for Arch Linux
+- **[orion](https://github.com/orion-ide/orion)** - Fast IDE built in Rust for older hardware with a vintage vibe and modern features
+- **[Matt](https://github.com/matt-i0/Matt)** - Matte black-themed terminal file manager built in Go
 - **[my-free-agents](https://github.com/Chintanpatel24/my-free-agents)** - Local proxy routing coding agents like Claude Code to custom APIs
 - **[Prexec](https://github.com/Chintanpatel24/Prexec)** - Cross-repository GitHub pull request tracker and analytics
+
+### Notable Contributions Based on My Interest
+
+- **[robin](https://github.com/apurvsinghgautam/robin)** - AI-powered dark web OSINT tool
+- **[Bibi-Bird](https://github.com/Alfredredbird/Bibi-Bird)** - SQL injection automation tool
+- **[tookie-osint](https://github.com/Alfredredbird/tookie-osint)** - OSINT tool for finding social media accounts across platforms
 
 ## Current Projects
 
@@ -29,7 +37,6 @@
 ### AI & Agent Tools
 
 - **[flint](https://github.com/flint-md/flint)** - Make your digital brain inside your computer
-- **[arrowcode](https://github.com/arrowcode-dev/arrowcode)** - Customizable swarm coding agent that lives in the terminal and runs tasks concurrently
 - **[my-free-agents](https://github.com/Chintanpatel24/my-free-agents)** - Proxy server redirecting requests to custom APIs for coding agents like Claude Code
 - **[-swarm](https://github.com/Chintanpatel24/-swarm)** - Multi-agent autonomous engineering team orchestra for Gemini in Antigravity
 - **[swik](https://github.com/Chintanpatel24/swik)** - AI agent headquarters where each agent has a physical presence in a 3D building
@@ -98,6 +105,7 @@
 
 *(Concept / planned projects — not yet implemented)*
 
+- **[arrowcode](https://github.com/arrowcode-dev/arrowcode)** - Customizable swarm coding agent that lives in the terminal and runs tasks concurrently
 - **[Gandiv-3227](https://github.com/Chintanpatel24/Gandiv-3227)** - Custom cyberdeck concept with built-in AI support
 - **[keligron](https://github.com/midwings/keligron)** - OSINT swiss army knife
 - **[jespo](https://github.com/midwings/jespo)** - Planned Midwings project
@@ -107,9 +115,3 @@
 - **[Wt-](https://github.com/TattvaOrg/Wt-)** - Planned TattvaOrg project
 
 </details>
-
-## Notable Contributions Based on My Interest
-
-- **[robin](https://github.com/apurvsinghgautam/robin)** - AI-powered dark web OSINT tool
-- **[Bibi-Bird](https://github.com/Alfredredbird/Bibi-Bird)** - SQL injection automation tool
-- **[tookie-osint](https://github.com/Alfredredbird/tookie-osint)** - OSINT tool for finding social media accounts across platforms
