@@ -25,8 +25,6 @@
 - **[Leer](https://github.com/TattvaOrg/Leer)** - User-configuration snapshot and selective-restore tool for Arch-family systems
 - **[Satra](https://github.com/TattvaOrg/Satra)** - Lightweight terminal-based process launcher and tracker
 - **[vibe](https://github.com/TattvaOrg/vibe)** - Rust desktop utility
-- **[Howl](https://github.com/TattvaOrg/Howl)** - TattvaOrg project
-- **[Wt-](https://github.com/TattvaOrg/Wt-)** - TattvaOrg project
 
 ### AI & Agent Tools
 
@@ -69,7 +67,6 @@
 ### Security & OSINT
 
 - **[grudarin](https://github.com/midwings/grudarin)** - Network spy tool
-- **[keligron](https://github.com/midwings/keligron)** - Swiss army knife for OSINT
 - **[mipler](https://github.com/Chintanpatel24/mipler)** - Structured investigation dashboard for collected OSINT data
 - **[torot](https://github.com/Chintanpatel24/torot)** - Run multiple bug bounty tools concurrently with AI
 - **[TTT](https://github.com/Chintanpatel24/TTT)** - Curated directory of dark web links
@@ -94,12 +91,20 @@
 - **[-Fake-products-Identification-by_Blockchain](https://github.com/Chintanpatel24/-Fake-products-Identification-by_Blockchain)** - Fake product identification using Solidity & blockchain
 - **[Machine-Lerning-Algorithems](https://github.com/Chintanpatel24/Machine-Lerning-Algorithems)** - Machine learning algorithms in Python
 - **[hello-world-from-everywhere](https://github.com/Chintanpatel24/hello-world-from-everywhere)** - Hello World collection
-- **[Gandiv-3227](https://github.com/Chintanpatel24/Gandiv-3227)** - Sandbox repository
-- **[jespo](https://github.com/midwings/jespo)** - Midwings repository
-- **[aternite](https://github.com/midwings/aternite)** - Midwings repository
-- **[devilseed](https://github.com/midwings/devilseed)** - Midwings repository
 
 </details>
+
+## Future Plans
+
+*(Concept / planned projects — not yet implemented)*
+
+- **[Gandiv-3227](https://github.com/Chintanpatel24/Gandiv-3227)** - Custom cyberdeck concept with built-in AI support
+- **[keligron](https://github.com/midwings/keligron)** - OSINT swiss army knife
+- **[jespo](https://github.com/midwings/jespo)** - Planned Midwings project
+- **[aternite](https://github.com/midwings/aternite)** - Planned Midwings project
+- **[devilseed](https://github.com/midwings/devilseed)** - Planned Midwings project
+- **[Howl](https://github.com/TattvaOrg/Howl)** - Planned TattvaOrg project
+- **[Wt-](https://github.com/TattvaOrg/Wt-)** - Planned TattvaOrg project
 
 ## Open Source Contributions
 
