@@ -20,7 +20,7 @@
 
 ## Current Projects
 
-### TattvaOrg (Linux Desktop & Wayland)
+### Love for Linux
 
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid effect and glassmorphism for Niri
 - **[Bubble](https://github.com/TattvaOrg/Bubble)** - Lightweight Qt6/QML file manager
@@ -33,6 +33,14 @@
 - **[Leer](https://github.com/TattvaOrg/Leer)** - User-configuration snapshot and selective-restore tool for Arch-family systems
 - **[Satra](https://github.com/TattvaOrg/Satra)** - Lightweight terminal-based process launcher and tracker
 - **[vibe](https://github.com/TattvaOrg/vibe)** - Rust desktop utility
+- **[awesome-fastfetch](https://github.com/Chintanpatel24/awesome-fastfetch)** - Community fastfetch config showcase
+- **[Matt](https://github.com/matt-i0/Matt)** - Matte black-themed terminal file manager built in Go
+- **[mattbar](https://github.com/matt-i0/mattbar)** - X11 bar for workspace management and shortcuts, inspired by waybar and polybar
+- **[Matt-sddm-dots](https://github.com/matt-i0/Matt-sddm-dots)** - Minimal glassmorphism SDDM login theme for Linux
+- **[Wee](https://github.com/Chintanpatel24/Wee)** - Browser built in Rust
+- **[cli-c](https://github.com/Chintanpatel24/cli-c)** - Copy anything by selecting and paste with a right-click
+- **[Linux-familytree](https://github.com/Chintanpatel24/Linux-familytree)** - Linux distribution family tree and Wikipedia reference links
+- **[.tar.gz-installer](https://github.com/Chintanpatel24/.tar.gz-installer)** - Installer for `.tar.gz` archives even without a direct binary or executable
 
 ### AI & Agent Tools
 
@@ -57,19 +65,6 @@
 - **[pinme](https://github.com/Chintanpatel24/pinme)** - Pin your repositories in your README as a pinned repo list
 - **[pinme-Ex](https://github.com/Chintanpatel24/pinme-Ex)** - Example repository of pinme-generated SVGs
 - **[saternet](https://github.com/Chintanpatel24/saternet)** - Manage all your Python virtual environments in one place
-- **[.tar.gz-installer](https://github.com/Chintanpatel24/.tar.gz-installer)** - Installer for `.tar.gz` archives even without a direct binary or executable
-
-### Systems, CLI & Linux
-
-- **[awesome-fastfetch](https://github.com/Chintanpatel24/awesome-fastfetch)** - Community fastfetch config showcase
-- **[Matt](https://github.com/matt-i0/Matt)** - Matte black-themed terminal file manager built in Go
-- **[mattbar](https://github.com/matt-i0/mattbar)** - X11 bar for workspace management and shortcuts, inspired by waybar and polybar
-- **[Matt-sddm-dots](https://github.com/matt-i0/Matt-sddm-dots)** - Minimal glassmorphism SDDM login theme for Linux
-- **[Wee](https://github.com/Chintanpatel24/Wee)** - Browser built in Rust
-- **[cli-c](https://github.com/Chintanpatel24/cli-c)** - Copy anything by selecting and paste with a right-click
-- **[fiver](https://github.com/Chintanpatel24/fiver)** - Establish a wireless connection between your desktop and phone
-- **[GrapheneOS-Guide](https://github.com/Chintanpatel24/GrapheneOS-Guide)** - Guide to using GrapheneOS
-- **[Linux-familytree](https://github.com/Chintanpatel24/Linux-familytree)** - Linux distribution family tree and Wikipedia reference links
 
 ### Security & OSINT
 
@@ -81,6 +76,8 @@
 ### Web, Creative & Mobile
 
 - **[dove](https://github.com/Chintanpatel24/dove)** - QR-code-based fully offline file sharing app
+- **[fiver](https://github.com/Chintanpatel24/fiver)** - Establish a wireless connection between your desktop and phone
+- **[GrapheneOS-Guide](https://github.com/Chintanpatel24/GrapheneOS-Guide)** - Guide to using GrapheneOS
 - **[plura](https://github.com/Chintanpatel24/plura)** - Self-hosted real-time collaborative mindmaps and project workflows
 - **[Libi](https://github.com/Chintanpatel24/Libi)** - Secure, private collaborative drawing board
 - **[ScrollerFrames](https://github.com/Chintanpatel24/ScrollerFrames)** - Convert video frames directly into scroll-driven HTML
@@ -111,7 +108,7 @@
 - **[jespo](https://github.com/midwings/jespo)** - Planned Midwings project
 - **[aternite](https://github.com/midwings/aternite)** - Planned Midwings project
 - **[devilseed](https://github.com/midwings/devilseed)** - Planned Midwings project
-- **[Howl](https://github.com/TattvaOrg/Howl)** - Planned TattvaOrg project
-- **[Wt-](https://github.com/TattvaOrg/Wt-)** - Planned TattvaOrg project
+- **[Howl](https://github.com/TattvaOrg/Howl)** - Planned Linux project
+- **[Wt-](https://github.com/TattvaOrg/Wt-)** - Planned Linux project
 
 </details>
