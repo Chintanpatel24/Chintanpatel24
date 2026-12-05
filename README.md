@@ -9,7 +9,7 @@
 - **[Glare](https://github.com/TattvaOrg/Glare)** - Lightweight system state manager TUI for Arch Linux
 - **[orion](https://github.com/orion-ide/orion)** - Fast IDE built in Rust for older hardware with a vintage vibe and modern features
 - **[Matt](https://github.com/matt-i0/Matt)** - Matte black-themed terminal file manager built in Go
-- **[my-free-agents](https://github.com/Chintanpatel24/my-free-agents)** - Local proxy routing coding agents like Claude Code to custom APIs
+- **[fiver](https://github.com/Chintanpatel24/fiver)** - Establish a wireless connection between your desktop and phone
 - **[Prexec](https://github.com/Chintanpatel24/Prexec)** - Cross-repository GitHub pull request tracker and analytics
 
 ### Notable Contributions Based on My Interest
@@ -82,7 +82,6 @@
 - **[Awsome-mascots](https://github.com/Chintanpatel24/Awsome-mascots)** - Collection of bot avatars and mascots
 - **[portfolio-themes](https://github.com/Chintanpatel24/portfolio-themes)** - Multi-themed portfolio templates for inspiration and agent reuse
 - **[terminal-style](https://github.com/Chintanpatel24/terminal-style)** - Terminal-style portfolio for testing agent workflows
-- **[bharat-yatra](https://github.com/Chintanpatel24/bharat-yatra)** - TypeScript web project
 - **[EcoByte.github.io](https://github.com/Chintanpatel24/EcoByte.github.io)** - Web project
 - **[NEO-MIRAI](https://github.com/Chintanpatel24/NEO-MIRAI)** - Website clone experiment
 
