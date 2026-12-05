@@ -19,9 +19,6 @@ Since open source helps me, I make my own projects open source too. and try to m
 
 </details>
 
-<details>
-<summary> About my something </summary>
-
 ## Start Here
 
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine
