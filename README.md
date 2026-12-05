@@ -54,7 +54,7 @@
 - **[Neuryx_v2](https://github.com/Chintanpatel24/Neuryx_v2)** - Train a deep transformer on your own data
 - **[how-it-works](https://github.com/Chintanpatel24/how-it-works)** - LLM-generated Mermaid architecture diagrams to understand behind-the-scenes internals
 
-### Systems & Web Tools
+### Systems, Web & Mobile
 
 - **[orion](https://github.com/orion-ide/orion)** - Fast IDE built in Rust for older hardware with a vintage vibe and modern features
 - **[silica](https://github.com/flint-md/silica)** - CLI tool that visualizes project structure graphically for easier codebase understanding
@@ -69,9 +69,6 @@
 - **[mipler](https://github.com/Chintanpatel24/mipler)** - Structured investigation dashboard for collected OSINT data
 - **[torot](https://github.com/Chintanpatel24/torot)** - Run multiple bug bounty tools concurrently with AI
 - **[TTT](https://github.com/Chintanpatel24/TTT)** - Curated directory of dark web links
-
-### Web, Creative & Mobile
-
 - **[dove](https://github.com/Chintanpatel24/dove)** - QR-code-based fully offline file sharing app
 - **[fiver](https://github.com/Chintanpatel24/fiver)** - Establish a wireless connection between your desktop and phone
 - **[GrapheneOS-Guide](https://github.com/Chintanpatel24/GrapheneOS-Guide)** - Guide to using GrapheneOS
