@@ -1,17 +1,26 @@
-### hi!!
-<!--I choose technology over fields, so I am not interested in one field like web, cyber, ML, appdev, etc.
-So there's no boundary for me. -->
-About me — it's <br>
+<details>
+<summary> About me </summary>
+
+---
+
 just tech <br>
+I choose technology over fields, so I am not interested in one field like web, cyber, ML, appdev, Ai,... <br>
+i just wanted to know how the system works behind the screen <br>
+So there's no boundary for me.<br>
 and <br>
-I keep low cortisol even under the highest stress. <br>
-I code because I want to & I enjoy it. <br>
-Every toy project I build solves a problem I have or replaces something that doesn't meet my needs. <br>
+i code because i want it or i enjoy it. <br>
+every toy project I build solves a problem I have or replaces something that doesn't meet my needs. or just increasing slop on the internet <br>
 So <br>
-I use open source, swarm with it — building without spending money on API bullies. <br>
-Since open source helps me, I make my own projects open source too. <br>
-> You'll find everything from `file & project managers` to full `IDEs`, from `Linux dotfiles` to `larger software` and `setups`, and even from `OSINT dashboards` to `ethical hacking tools`.<br>
-- Just `@` me — I'll be there for sure!
+I use open source,building without spending money on API bullies. <br>
+Since open source helps me, I make my own projects open source too. and try to maintain each  <br>
+> You'll find everything from `file & project managers` to full `IDEs`, from `Linux dotfiles` to `larger software` and `setups`, and even from `OSINT dashboards` to `*******`.<br>
+
+---
+
+</details>
+
+<details>
+<summary> About my something </summary>
 
 ## Start Here
 
@@ -126,5 +135,6 @@ Since open source helps me, I make my own projects open source too. <br>
 
 <img width="1331" height="90" alt="title" src="https://github.com/user-attachments/assets/2d299fee-15af-4053-a4e4-5b07ddf83494" />
 
+</details>
 </details>
 </details>
