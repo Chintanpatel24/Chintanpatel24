@@ -122,7 +122,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 
 ### Future Plans
 
-*(Concept / planned projects — not yet implemented)*
+*(Concept / planned projects - not yet implemented)*
 
 - **[arrowcode](https://github.com/arrowcode-dev/arrowcode)** - Customizable swarm coding agent that lives in the terminal and runs tasks concurrently
 - **[Gandiv-3227](https://github.com/Chintanpatel24/Gandiv-3227)** - Custom cyberdeck concept with built-in AI support
@@ -133,6 +133,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 - **[Howl](https://github.com/TattvaOrg/Howl)** - Planned Linux project
 - **[Wt-](https://github.com/TattvaOrg/Wt-)** - Planned Linux project
 
+and many more.....
 <img width="1331" height="90" alt="title" src="https://github.com/user-attachments/assets/2d299fee-15af-4053-a4e4-5b07ddf83494" />
 
 </details>
