@@ -12,7 +12,7 @@
 - **[fiver](https://github.com/Chintanpatel24/fiver)** - Establish a wireless connection between your desktop and phone
 - **[Prexec](https://github.com/Chintanpatel24/Prexec)** - Cross-repository GitHub pull request tracker and analytics
 
-### Notable Contributions Based on My Interest
+### Contributions Based on My Interest
 
 - **[robin](https://github.com/apurvsinghgautam/robin)** - AI-powered dark web OSINT tool
 - **[Bibi-Bird](https://github.com/Alfredredbird/Bibi-Bird)** - SQL injection automation tool
