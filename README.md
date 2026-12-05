@@ -1,14 +1,14 @@
 ## Start Here
 
-- **[flint](https://github.com/flint-md/flint)** - Make your digital brain inside your computer
-- **[awesome-fastfetch](https://github.com/Chintanpatel24/awesome-fastfetch)** - Fastfetch config collection — use others' configs and contribute yours
-- **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid effect and glassmorphism for Niri
-- **[Bubble](https://github.com/TattvaOrg/Bubble)** - Lightweight Qt6/QML file manager
-- **[Awe](https://github.com/TattvaOrg/Awe)** - Material theme-based widgets for the Linux desktop
-- **[gitlyy](https://github.com/Chintanpatel24/gitlyy)** - GitHub README stats and contribution graphs for your profile
+- **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine
+- **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid glass effects and glassmorphism for the Niri compositor
+- **[agility-shell](https://github.com/TattvaOrg/agility-shell)** - Lightweight, customizable desktop shell for Wayland
+- **[Bubble](https://github.com/TattvaOrg/Bubble)** - Fast, minimal Qt6/QML file manager
+- **[Awe](https://github.com/TattvaOrg/Awe)** - Material-themed desktop widgets for Linux
 - **[drizzle](https://github.com/TattvaOrg/drizzle)** - Lightweight dock for Wayland desktops
-- **[my-free-agents](https://github.com/Chintanpatel24/my-free-agents)** - Proxy server redirecting requests to custom APIs for coding agents like Claude Code
-- **[Prexec](https://github.com/Chintanpatel24/Prexec)** - GitHub PR tracker and analysis tool across all repositories
+- **[awesome-fastfetch](https://github.com/Chintanpatel24/awesome-fastfetch)** - Community-curated collection of fastfetch configurations
+- **[my-free-agents](https://github.com/Chintanpatel24/my-free-agents)** - Local proxy routing coding agents like Claude Code to custom APIs
+- **[Prexec](https://github.com/Chintanpatel24/Prexec)** - Cross-repository GitHub pull request tracker and analytics
 
 ## Current Projects
 
