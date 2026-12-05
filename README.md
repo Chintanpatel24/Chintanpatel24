@@ -18,6 +18,11 @@
 - **[Bibi-Bird](https://github.com/Alfredredbird/Bibi-Bird)** - SQL injection automation tool
 - **[tookie-osint](https://github.com/Alfredredbird/tookie-osint)** - OSINT tool for finding social media accounts across platforms
 
+---
+
+<details>
+<summary>List of my most of projects </summary>
+  
 ## Current Projects
 
 ### Linux & Desktop
@@ -104,4 +109,5 @@
 - **[Howl](https://github.com/TattvaOrg/Howl)** - Planned Linux project
 - **[Wt-](https://github.com/TattvaOrg/Wt-)** - Planned Linux project
 
+</details>
 </details>
