@@ -1,3 +1,19 @@
+### hi!!
+<!--I choose technology over fields, so I am not interested in one field like w3,cyber,ml,appdev, etc..<br>
+So there's no boundary for me - -->
+About me !! - it's <br>
+just a tech<br>
+and <br>
+I can feel low cortisol even if there's the highest stress. <br>
+I code it because i want it& i enjoy it. <br>
+Every toy-project I create solves a problem I have or replaces something that doesn’t meet my needs. <br>
+so <br>
+I use open source , swarm it- making with it -without spending my money on API bullies. <br>
+Since open source helps me, I make my own projects open source too <br>
+> You’ll find everything from `file&project managers` to full `IDEs`,n from `Linux dotfiles` to `largersoftwares` and `setups`, and even from `OSINT deskbords` to `eth-hacking tools`.<br>
+> Because everything is open source, I tried to maintain each, [contribut hear](https://github.com/Chintanpatel24/pinme-Ex) !! <br>
+- just use `@` i will be there for sure !!
+
 ## Start Here
 
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine
