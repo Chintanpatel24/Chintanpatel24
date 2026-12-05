@@ -1,24 +1,3 @@
-<details>
-<summary> About me </summary>
-
----
-
-just tech <br>
-I choose technology over fields, so I am not interested in one field like web, cyber, ML, appdev, Ai,... <br>
-i just wanted to know how the system works behind the screen <br>
-So there's no boundary for me.<br>
-and <br>
-i code because i want it or i enjoy it. <br>
-every toy project I build solves a problem I have or replaces something that doesn't meet my needs. or just increasing slop on the internet <br>
-So <br>
-I use open source,building without spending money on API bullies. <br>
-Since open source helps me, I make my own projects open source too. and try to maintain each  <br>
-> You'll find everything from `file & project managers` to full `IDEs`, from `Linux dotfiles` to `larger software` and `setups`, and even from `OSINT dashboards` to `*******`.<br>
-
----
-
-</details>
-
 ## Start Here
 
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine
@@ -40,6 +19,27 @@ Since open source helps me, I make my own projects open source too. and try to m
 - **[tookie-osint](https://github.com/Alfredredbird/tookie-osint)** - OSINT tool for finding social media accounts across platforms
 
 ---
+
+<details>
+<summary> About me </summary>
+
+---
+
+just tech <br>
+I choose technology over fields, so I am not interested in one field like web, cyber, ML, appdev, Ai,... <br>
+i just wanted to know how the system works behind the screen <br>
+So there's no boundary for me.<br>
+and <br>
+i code because i want it or i enjoy it. <br>
+every toy project I build solves a problem I have or replaces something that doesn't meet my needs. or just increasing slop on the internet <br>
+So <br>
+I use open source,building without spending money on API bullies. <br>
+Since open source helps me, I make my own projects open source too. and try to maintain each  <br>
+> You'll find everything from `file & project managers` to full `IDEs`, from `Linux dotfiles` to `larger software` and `setups`, and even from `OSINT dashboards` to `*******`.<br>
+
+---
+
+</details>
 
 <details>
 <summary>List of my most of projects </summary>
