@@ -1,5 +1,3 @@
-<img width="1331" height="90" alt="title" src="https://github.com/user-attachments/assets/2d299fee-15af-4053-a4e4-5b07ddf83494" />
-
 ## Start Here
 
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine
@@ -110,6 +108,8 @@
 - **[devilseed](https://github.com/midwings/devilseed)** - Planned Midwings project
 - **[Howl](https://github.com/TattvaOrg/Howl)** - Planned Linux project
 - **[Wt-](https://github.com/TattvaOrg/Wt-)** - Planned Linux project
+
+<img width="1331" height="90" alt="title" src="https://github.com/user-attachments/assets/2d299fee-15af-4053-a4e4-5b07ddf83494" />
 
 </details>
 </details>
