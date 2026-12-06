@@ -21,7 +21,7 @@ jobs:
       - uses: yalongwastaken/git-koi@v1
         with:
           body: white
-          size: 768x256
+          size: 512x256
           scale: 1
           output-dir: koi
       - name: Commit the koi if it changed
