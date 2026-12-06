@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My koi" />
+</p>
+
 ## Start Here
 
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine
