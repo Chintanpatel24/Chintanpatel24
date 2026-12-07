@@ -94,7 +94,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 - **[Neuryx_v2](https://github.com/Chintanpatel24/Neuryx_v2)** - Train a deep transformer on your own data.
 - **[how-it-works](https://github.com/Chintanpatel24/how-it-works)** - LLM-generated Mermaid architecture diagrams to understand behind-the-scenes internals.
 
-### Systems, Web & Mobile
+### Developer & GitHub Tools
 
 - **[orion](https://github.com/orion-ide/orion)** - Fast IDE built in Rust for older hardware with a vintage vibe and modern features.
 - **[silica](https://github.com/flint-md/silica)** - CLI tool that visualizes project structure graphically for easier codebase understanding.
@@ -105,10 +105,16 @@ Since open source helps me, I make my own projects open source too. and try to m
 - **[pinme](https://github.com/Chintanpatel24/pinme)** - Pin your repositories in your README as a pinned repo list.
 - **[pinme-Ex](https://github.com/Chintanpatel24/pinme-Ex)** - Example repository of pinme-generated SVGs.
 - **[saternet](https://github.com/Chintanpatel24/saternet)** - Manage all your Python virtual environments in one place.
+
+### Security & OSINT
+
 - **[grudarin](https://github.com/midwings/grudarin)** - Network spy tool.
 - **[mipler](https://github.com/Chintanpatel24/mipler)** - Structured investigation dashboard for collected OSINT data.
 - **[torot](https://github.com/Chintanpatel24/torot)** - Run multiple bug bounty tools concurrently with AI.
 - **[TTT](https://github.com/Chintanpatel24/TTT)** - Curated directory of dark web links.
+
+### Web, Mobile & Creative
+
 - **[dove](https://github.com/Chintanpatel24/dove)** - QR-code-based fully offline file sharing app.
 - **[fiver](https://github.com/Chintanpatel24/fiver)** - Establish a wireless connection between your desktop and phone.
 - **[GrapheneOS-Guide](https://github.com/Chintanpatel24/GrapheneOS-Guide)** - Guide to using GrapheneOS.
