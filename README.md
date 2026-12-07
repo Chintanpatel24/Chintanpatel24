@@ -12,7 +12,7 @@
 
 ---
 
-just tech <br>
+just a tech <br>
 I choose technology over fields, so I am not interested in one field like web, cyber, ML, appdev, Ai,... <br>
 i just wanted to know how the system works behind the screen <br>
 So there's no boundary for me.<br>
