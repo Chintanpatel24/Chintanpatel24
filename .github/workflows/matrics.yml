@@ -17,13 +17,11 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: top.svg
-          token: ${{ secrets.METRICS }}
-          committer_token: ${{ secrets.METRICS }}
-          
-          # Force commit as YOU (Green Squares + Contributor status)
-          committer_name: ${{ secrets.GIT_NAME }}
-          committer_email: ${{ secrets.GIT_EMAIL }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           committer_message: "feat: update top metrics - $(date +'%Y-%m-%d %H:%M:%S') [skip ci]"
+          retries: 3
+          retries_delay: 5
 
           user: Chintanpatel24
           template: classic
@@ -78,11 +76,11 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: midd.svg
-          token: ${{ secrets.METRICS }}
-          committer_token: ${{ secrets.METRICS }}
-          committer_name: ${{ secrets.GIT_NAME }}
-          committer_email: ${{ secrets.GIT_EMAIL }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           committer_message: "feat: update middle metrics [skip ci]"
+          retries: 3
+          retries_delay: 5
 
           user: Chintanpatel24
           base: ""
@@ -96,11 +94,11 @@ jobs:
         uses: lowlighter/metrics@latest
         with:
           filename: bottom.svg
-          token: ${{ secrets.METRICS }}
-          committer_token: ${{ secrets.METRICS }}
-          committer_name: ${{ secrets.GIT_NAME }}
-          committer_email: ${{ secrets.GIT_EMAIL }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          committer_token: ${{ secrets.GITHUB_TOKEN }}
           committer_message: "feat: update bottom metrics [skip ci]"
+          retries: 3
+          retries_delay: 5
 
           user: Chintanpatel24
           base: ""
