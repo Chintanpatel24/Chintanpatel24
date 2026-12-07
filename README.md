@@ -38,6 +38,7 @@
 ### Linux & Desktop
 
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid effect and glassmorphism for Niri.
+- **[Dew](https://github.com/TattvaOrg/dew)** - Liquid glass desktop shell for Lniri.
 - **[Bubble](https://github.com/TattvaOrg/Bubble)** - Lightweight Qt6/QML file manager.
 - **[Awe](https://github.com/TattvaOrg/Awe)** - Material theme-based widgets for the Linux desktop.
 - **[drizzle](https://github.com/TattvaOrg/drizzle)** - Lightweight dock for Wayland desktops.
