@@ -139,10 +139,10 @@ Since open source helps me, I make my own projects open source too. and try to m
 
 ---
 
-</details>
 
----
 
 <p align="center">
   <img src="koi/koi.gif" width="256" alt="My koi" />
 </p>
+
+</details>
