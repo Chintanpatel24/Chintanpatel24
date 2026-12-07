@@ -5,7 +5,7 @@
 ---
 
 <details>
-<summary> <h2> About my something </h2>  </summary>
+<summary> <h5> About my something </h5>  </summary>
 
 ## Start Here
 
