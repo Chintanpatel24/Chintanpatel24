@@ -2,6 +2,11 @@
   <img src="knight-rest.gif" width="680" alt="Knight resting" />
 </p>
 
+---
+
+<details>
+<summary> <h2>  </h2>  </summary>
+
 ## Start Here
 
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine
@@ -118,7 +123,7 @@ and many more.....
 
 </details>
 </details>
-</details>
+
 
 <details>
 <summary> About me </summary>
@@ -145,4 +150,5 @@ Since open source helps me, I make my own projects open source too. and try to m
   <img src="koi/koi.gif" width="256" alt="My koi" />
 </p>
 
+</details>
 </details>
