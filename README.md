@@ -20,7 +20,7 @@ and <br>
 i code because i want it or i enjoy it. <br>
 every toy project I build solves a problem I have or replaces something that doesn't meet my needs. or just increasing slop on the internet <br>
 So <br>
-I use open source,building without spending money on API bullies. <br>
+I use open source,building without spending money on API. <br>
 Since open source helps me, I make my own projects open source too. and try to maintain each  <br>
 > You'll find everything from `file & project managers` to full `IDEs`, from `Linux dotfiles` to `larger software` and `setups`, and even from `OSINT dashboards` to `*******`.<br>
 
