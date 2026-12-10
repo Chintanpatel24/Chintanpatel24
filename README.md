@@ -1,5 +1,7 @@
+<div align=center>
 <img src="knight-rest.gif" width="680" alt="Knight resting" />
-Low cortisol....           
+</div>
+
 <details>
 <summary> <h5> About my something... </h5>  </summary>
   
@@ -8,6 +10,7 @@ Low cortisol....
 
 ---
 
+Low cortisol....<br>
 just a tech <br>
 I choose technology over fields, so I am not interested in one field like web, cyber, ML, appdev, Ai,... <br>
 i just wanted to know how the system works behind the screen <br>
