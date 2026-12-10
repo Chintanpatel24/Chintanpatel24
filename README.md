@@ -1,11 +1,5 @@
-<p align="center">
-  <img src="knight-rest.gif" width="680" alt="Knight resting" />
-</p>
-
-                  Low cortisol....
-
----
-
+<img src="knight-rest.gif" width="680" alt="Knight resting" />
+Low cortisol....           
 <details>
 <summary> <h5> About my something... </h5>  </summary>
   
