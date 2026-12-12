@@ -40,6 +40,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 - **[Awe](https://github.com/TattvaOrg/Awe)** - Material-themed desktop widgets for Linux.
 - **[drizzle](https://github.com/TattvaOrg/drizzle)** - Lightweight dock for Wayland desktops.
 - **[Glare](https://github.com/TattvaOrg/Glare)** - Lightweight system state manager TUI for Arch Linux.
+- **[Ola](https://github.com/Chintanpatel24/Olo)** - Launcher for Android.
 - **[orion](https://github.com/orion-ide/orion)** - Fast IDE built in Rust for older hardware with a vintage vibe and modern features.
 - **[Matt](https://github.com/matt-i0/Matt)** - Matte black-themed terminal file manager built in Go.
 - **[fiver](https://github.com/Chintanpatel24/fiver)** - Establish a wireless connection between your desktop and phone.
@@ -114,6 +115,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 
 ### Web, Mobile & Creative
 
+- **[Ola](https://github.com/Chintanpatel24/Olo)** - Launcher for Android.
 - **[dove](https://github.com/Chintanpatel24/dove)** - QR-code-based fully offline file sharing app.
 - **[fiver](https://github.com/Chintanpatel24/fiver)** - Establish a wireless connection between your desktop and phone.
 - **[GrapheneOS-Guide](https://github.com/Chintanpatel24/GrapheneOS-Guide)** - Guide to using GrapheneOS.
