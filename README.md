@@ -32,6 +32,7 @@ Since open source helps me, I make my own projects open source too. and try to m
   
 ## Start Here
 
+- **[RSI](https://github.com/Chintanpatel24/RSI) - Recursive self-improvement.
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine.
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid glass effects and glassmorphism for the Niri compositor.
 - **[agility-shell](https://github.com/TattvaOrg/agility-shell)** - Lightweight, customizable desktop shell for Wayland.
