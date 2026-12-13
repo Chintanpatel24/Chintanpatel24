@@ -85,6 +85,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 
 ### AI & Agent Tools
 
+- **[RSI](https://github.com/Chintanpatel24/RSI) - Recursive self-improvement.
 - **[flint](https://github.com/flint-md/flint)** - Make your digital brain inside your computer.
 - **[my-free-agents](https://github.com/Chintanpatel24/my-free-agents)** - Proxy server redirecting requests to custom APIs for coding agents like Claude Code.
 - **[-swarm](https://github.com/Chintanpatel24/-swarm)** - Multi-agent autonomous engineering team orchestra for Gemini in Antigravity.
