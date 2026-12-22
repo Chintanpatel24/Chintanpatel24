@@ -33,7 +33,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 ## Start Here
 
 - **[RSI](https://github.com/Chintanpatel24/RSI)** - Recursive self-improvement.
-- **[Rook](https://github.com/TattvaOrg/Rook)** - Progrimming language helps to manage and handle roost OS.
+- **[Rook](https://github.com/Roost-os/Rook)** - Progrimming language helps to handle roost OS.
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine.
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid glass effects and glassmorphism for the Niri compositor.
 - **[agility-shell](https://github.com/TattvaOrg/agility-shell)** - Lightweight, customizable desktop shell for Wayland.
@@ -97,6 +97,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 - **[Neuryx](https://github.com/Chintanpatel24/Neuryx)** - Decoder-only transformer built from scratch in pure Python.
 - **[Neuryx_v2](https://github.com/Chintanpatel24/Neuryx_v2)** - Train a deep transformer on your own data.
 - **[how-it-works](https://github.com/Chintanpatel24/how-it-works)** - LLM-generated Mermaid architecture diagrams to understand behind-the-scenes internals.
+- **[arrowcode](https://github.com/arrowcode-dev/arrowcode)** - Customizable swarm coding agent that lives in the terminal and runs tasks concurrently.
 
 ### Developer & GitHub Tools
 
@@ -146,7 +147,6 @@ Since open source helps me, I make my own projects open source too. and try to m
 
 *(Concept / planned projects - not yet implemented)*
 
-- **[arrowcode](https://github.com/arrowcode-dev/arrowcode)** - Customizable swarm coding agent that lives in the terminal and runs tasks concurrently.
 - **[Gandiv-3227](https://github.com/Chintanpatel24/Gandiv-3227)** - Custom cyberdeck concept with built-in AI support.
 - **[keligron](https://github.com/midwings/keligron)** - OSINT swiss army knife.
 - **[jespo](https://github.com/midwings/jespo)** - Planned Midwings project.
