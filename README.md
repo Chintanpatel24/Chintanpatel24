@@ -33,6 +33,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 ## Start Here
 
 - **[RSI](https://github.com/Chintanpatel24/RSI)** - Recursive self-improvement.
+- **[Roost](https://github.com/Roost-os/Roost)** - A declarative Linux distribution.
 - **[Rook](https://github.com/Roost-os/Rook)** - Progrimming language helps to handle roost OS.
 - **[flint](https://github.com/flint-md/flint)** - Local-first digital brain and knowledge base on your machine.
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid glass effects and glassmorphism for the Niri compositor.
@@ -64,6 +65,8 @@ Since open source helps me, I make my own projects open source too. and try to m
 
 ### Linux & Desktop
 
+- **[Roost](https://github.com/Roost-os/Roost)** - A declarative Linux distribution.
+- **[Rook](https://github.com/Roost-os/Rook)** - Progrimming language helps to handle roost OS.
 - **[Lniri](https://github.com/TattvaOrg/Lniri)** - Liquid effect and glassmorphism for Niri.
 - **[Dew](https://github.com/TattvaOrg/dew)** - Liquid glass desktop shell for Lniri.
 - **[Bubble](https://github.com/TattvaOrg/Bubble)** - Lightweight Qt6/QML file manager.
