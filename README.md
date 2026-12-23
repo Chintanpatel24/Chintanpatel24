@@ -51,6 +51,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 ### Contributions in My Interest
 
 - **[robin](https://github.com/apurvsinghgautam/robin)** - AI-powered dark web OSINT tool.
+- **[sherlock](https://github.com/sherlock-project/sherlock)** - Hunt down social media accounts by username across social networks.
 - **[Bibi-Bird](https://github.com/Alfredredbird/Bibi-Bird)** - SQL injection automation tool.
 - **[tookie-osint](https://github.com/Alfredredbird/tookie-osint)** - OSINT tool for finding social media accounts across platforms.
 
