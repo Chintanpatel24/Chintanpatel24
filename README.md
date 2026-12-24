@@ -144,8 +144,6 @@ Since open source helps me, I make my own projects open source too. and try to m
 ### Older Experiments
 
 - **[-Fake-products-Identification-by_Blockchain](https://github.com/Chintanpatel24/-Fake-products-Identification-by_Blockchain)** - Fake product identification using Solidity & blockchain.
-- **[Machine-Lerning-Algorithems](https://github.com/Chintanpatel24/Machine-Lerning-Algorithems)** - Machine learning algorithms in Python.
-- **[hello-world-from-everywhere](https://github.com/Chintanpatel24/hello-world-from-everywhere)** - Hello World collection.
 
 ### Future Plans
 
