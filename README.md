@@ -72,6 +72,7 @@ Since open source helps me, I make my own projects open source too. and try to m
 - **[Bubble](https://github.com/TattvaOrg/Bubble)** - Lightweight Qt6/QML file manager.
 - **[Awe](https://github.com/TattvaOrg/Awe)** - Material theme-based widgets for the Linux desktop.
 - **[drizzle](https://github.com/TattvaOrg/drizzle)** - Lightweight dock for Wayland desktops.
+- **[monatra](https://github.com/TattvaOrg/monatra)** - Mulit-screen manager for lniri and niri.
 - **[agility-shell](https://github.com/TattvaOrg/agility-shell)** - Lightweight desktop shell for Wayland.
 - **[Mistbar](https://github.com/TattvaOrg/Mistbar)** - Wayland compositor bar built for Mac-inspired themes.
 - **[mizzle](https://github.com/TattvaOrg/mizzle)** - Liquid glass effects for Linux.
